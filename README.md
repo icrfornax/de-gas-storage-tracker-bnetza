@@ -33,28 +33,28 @@ Stand aus `data/projections.csv`, letzter Lauf:
 
 ```text
 Projektion #Gasspeicher DE vom 2026-12-16
-Fuellstand 45.15% am 2026-12-13
+Fuellstand 44.95% am 2026-12-14
 Kritisches Minimum 20% (Entnahmerate bricht stark ein)
 
 Szenarien - Minimum wird erreicht am:
 
-nicht erreicht (nicht-negative Rate)
+2031-03-22
 Optimistisch (20% weniger Entnahme)
-(0.048%/Tag)
+(-0.016%/Tag)
 
-nicht erreicht (nicht-negative Rate)
+2030-05-14
 Kleinste Entnahme
-(0.04%/Tag)
+(-0.02%/Tag)
 
-2027-02-12
+2027-02-04
 Durchschnittliche Entnahme
-(-0.410333%/Tag)
+(-0.474%/Tag)
 
 2027-01-04
 Groesste Entnahme
 (-1.14%/Tag)
 
-2026-12-31
+2027-01-01
 Pessimistisch (20% mehr Entnahme)
 (-1.368%/Tag)
 ```
