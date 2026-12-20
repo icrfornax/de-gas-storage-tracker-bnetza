@@ -32,29 +32,29 @@ python -m http.server 8765
 Stand aus `data/projections.csv`, letzter Lauf:
 
 ```text
-Projektion #Gasspeicher DE vom 2026-12-17
-Fuellstand 44.86% am 2026-12-15
+Projektion #Gasspeicher DE vom 2026-12-20
+Fuellstand 44.51% am 2026-12-18
 Kritisches Minimum 20% (Entnahmerate bricht stark ein)
 
 Szenarien - Minimum wird erreicht am:
 
-nicht erreicht (nicht-negative Rate)
+2031-02-26
 Optimistisch (20% weniger Entnahme)
-(0.048%/Tag)
+(-0.016%/Tag)
 
-nicht erreicht (nicht-negative Rate)
+2030-04-26
 Kleinste Entnahme
-(0.04%/Tag)
+(-0.02%/Tag)
 
-2027-02-13
+2027-02-14
 Durchschnittliche Entnahme
-(-0.414%/Tag)
+(-0.421333%/Tag)
 
-2027-01-05
+2027-01-08
 Groesste Entnahme
 (-1.14%/Tag)
 
-2027-01-02
+2027-01-04
 Pessimistisch (20% mehr Entnahme)
 (-1.368%/Tag)
 ```
